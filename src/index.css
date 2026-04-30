@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-wa-header: #075E54;
+  --color-wa-bg: #ECE5DD;
+  --color-wa-bubble-out: #DCF8C6;
+  --color-wa-bubble-in: #FFFFFF;
+  --color-wa-primary: #25D366;
+  --color-wa-btn-border: #D1D7DB;
+  
+  /* Logic from Design Spec */
+  --color-surface: #f3fcef;
+  --color-on-surface: #151e16;
+  --color-outline: #6c7b6b;
+}
+
+@layer base {
+  body {
+    @apply bg-wa-bg text-on-surface font-sans antialiased;
+  }
+}
+
+/* Custom scrollbar for chat */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Availability Assistant",
+  "description": "WhatsApp-style chat interface for teachers to confirm and manage their academic availability periods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
